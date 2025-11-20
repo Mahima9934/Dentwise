@@ -13,7 +13,7 @@ export function generateAvatar(name: string, gender: "MALE" | "FEMALE") {
   return `${base}/boy?username=${username}`;
 }
 
-// phone formatting function for US numbers - ai generated 🎉
+// phone formatting function for US numbers - ai generated 
 export const formatPhoneNumber = (value: string) => {
   if (!value) return value;
 
